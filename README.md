@@ -14,7 +14,6 @@ Galería de lugares construida con React, JavaScript y Vite. Este proyecto migra
 Necesitas Node.js 20.19.x o posterior dentro de la versión 20, o Node.js 22.12 o posterior, y npm. Desde la raíz del repositorio clonado, ejecuta:
 
 ```bash
-cd web_project_around_react
 npm ci
 npm run dev
 ```
